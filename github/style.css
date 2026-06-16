@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+  --main-color: lemonchiffon;
+  --primary-color:black;
+}
+
+button{
+  background: var(--main-color);
+  padding: 20px 30px;
+  border: none;
+  cursor:pointer;
+}
+
+*{
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+}
+
+body{
+  background: black;
+}
+
+nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  color: white;
+  padding-top: 20px;
+  font-family: sans-serif;
+}
