@@ -1,13 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
 
 :root{
-  --main-color: lemonchiffon;
+  --main-color:khaki;
   --primary-color:black;
 }
 
 button{
+  padding: 10px 30px;
   background: var(--main-color);
-  padding: 20px 30px;
   border: none;
   cursor:pointer;
 }
@@ -30,3 +30,102 @@ nav{
   padding-top: 20px;
   font-family: sans-serif;
 }
+
+li{
+  display: inline;
+  list-style: none;
+}
+
+li a{
+  text-decoration: none;
+  color: white;
+  margin-left: 40px;
+  padding-bottom: 10px;
+}
+
+li a:hover{
+  border-bottom: 2px solid var(--main-color);
+}
+
+.header{
+  background:url("https://png.pngtree.com/png-clipart/20250122/original/pngtree-delicious-cappuccino-coffee-cup-with-frothy-latte-art-and-scattered-roasted-png-image_19991380.png ");
+  color:darkgrey;
+  background-position:center;
+  background-size: 300px auto;
+  background-repeat: no-repeat;
+  height: 100vh;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  /* flexbox */
+  display: flex;
+  align-items:center;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+}
+
+.main-headings{
+  position:absolute;
+  top: 7rem;
+  font-size:4rem;
+  word-spacing:10px;
+  margin-bottom: -40px;
+}
+
+.primary-heading{
+ position: absolute;
+ bottom: 5rem;
+ font-size: 3rem;
+ word-spacing: 8px;
+}
+
+.main-btn{
+  position: absolute;
+  bottom:10rem; 
+}
+
+#Our-story{
+  height: 100vh;
+  margin-top: 15%;
+  display: flex;
+  align-items: center;
+  justify-content:space-around;
+  flex-wrap: wrap;
+}
+
+.img{
+  background: url(' https://png.pngtree.com/thumb_back/fh260/background/20230411/pngtree-milk-tea-tea-drink-black-pearl-image_2207952.jpg');
+  height: 300px;
+  width: 300px;
+  background-position: center;
+  background-size: cover;
+}
+
+.title-style{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  
+}
+
+.title{
+  font-family: sans-serif;
+  font-size: 4rem;
+  color:white;
+  transform: translateX(-100px);
+  
+}
+.line{
+  width: 100px;
+  height: 2px;
+  background: white;
+  transform: translateX(-120px);
+}
+.section-content{
+ max-width: 500px;
+ color: white;
+ line-height: 1.5;
+ font-family: sans-serif;
+ margin: 20px 0;
+}
+
